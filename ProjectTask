@@ -1,0 +1,3 @@
+Erstelle ein python-Programm, dass die Ausgabedateien von FeatureCount (bioinformatisches Tool) für mehrere Samples in eine Matrix für die Verarbeitung mit DESeq2 umwandelt. 
+Speichere die Matrix in einer tab-separierten als auch einer xlsx-Datei ab. 
+Akzeptiere als Eingabeparameter einen relativen Pfad  zum Verzeichnis, das alle *_read_counts.txt Dateien enthält.
